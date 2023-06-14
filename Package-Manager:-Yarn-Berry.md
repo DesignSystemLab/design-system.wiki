@@ -1,4 +1,4 @@
-JDesignSystem에서는 효율적이고 강력한 패키지 관리를 위해 Yarn Berry를 패키지 관리자로 채택하였습니다.
+`J Design System`에서는 효율적이고 강력한 패키지 관리를 위해 Yarn Berry를 패키지 관리자로 채택하였습니다.
 
 ## 왜 yarn berry 인가요?
 
