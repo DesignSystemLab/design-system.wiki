@@ -7,7 +7,6 @@
 ### Configure
 최상위 `package.json`에 아래와 같이 하위 패키지 경로를 설정하고, 편의상 각 패키지들을 별개로 설치할 수 있도록 지원하고자 하기 때문에 private 옵션은 설정하지 않았습니다.
 ```json
-//📂root/package.json
 {
     "name": "jdesignlab",
     "packageManager": "yarn@3.3.1",
