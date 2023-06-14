@@ -1,18 +1,15 @@
 JDesignSystem에서는 효율적이고 강력한 패키지 관리를 위해 Yarn Berry를 패키지 관리자로 채택하였습니다.
 
-**왜 yarn berry 인가요?**
+## 왜 yarn berry 인가요?
 
-yarn berry는 기존 npm의 단점을 극복함과 동시에, 보다 여러가지 강점을 제공합니다:
+yarn berry는 기존 npm의 단점을 극복함과 동시에, 보다 여러가지 강점을 제공합니다
 
 1. 저장공간 절약
     
     pnp방식을 활용한다면 node_modules를 생성하는 대신, 패키지에 대한 정보를 .yarn/.cache 폴더에  .zip형식으로 압축해 저장하고, 이를 찾기 위한 정보를 pnp.cjs라는 파일에 의존성 lookup파일을 생성해서 기록합니다. 이러한 방식은 파일 수를 크게 줄여 저장공간을 절약하며, 프로젝트의 규모가 커지더라도 그에 따른 저장공간의 증가를 최소화합니다. 
     
 2. 설치시간 절약
-    
-    yarn berry는 패키지 설치 프로세스를 최적화합니다. node_modules에서 패키지를 찾는 방법은 디렉터리 구조를 반복적으로 순회해야하는 불필요한 로직을 포함합니다. 이와 달리 yarn berry는 단일 파일 구조와 심볼릭 링크를 활용한 pnp.cjs파일을 사용하여 패키지를 효율적으로 관리하고 탐색시간을 줄일 수 있게 됩니다. 
-    
-    https://github.com/nodejs/node/blob/24fc302eadf64d2518733a2ae40355916e6990f7/lib/internal/modules/cjs/loader.js#L321-L336
+    yarn berry는 패키지 설치 프로세스를 최적화합니다. node_modules에서 패키지를 찾는 방법은 디렉터리 구조를 반복적으로 순회해야하는 불필요한 로직을 포함합니다. 이와 달리 yarn berry는 단일 파일 구조와 심볼릭 링크를 활용한 pnp.cjs파일을 사용하여 패키지를 효율적으로 관리하고 [탐색시간](https://github.com/nodejs/node/blob/24fc302eadf64d2518733a2ae40355916e6990f7/lib/internal/modules/cjs/loader.js#L321-L336)을 줄일 수 있게 됩니다. 
     
 3. node_modules의 유령의존성 해결
     
