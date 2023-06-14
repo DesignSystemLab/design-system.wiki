@@ -9,28 +9,28 @@ JDesignSystem은 복잡한 사용자 인터페이스를 위한 높은 수준의 
 
 ```jsx
 <Button
-	icon={<Icon type="gear" />}
-	label="Customize"
+  icon={<Icon type="gear" />}
+  label="Customize"
 />
 ```
 
 ```jsx
 <Button icon="gear">
-	Customize
+  Customize
 </Button>
 ```
 
 ```jsx
 <Button>
-	Customize
-	<ButtonIcon type="gear" /> 
+  Customize
+  <ButtonIcon type="gear" /> 
 </Button>
 ```
 
 ```jsx
 <Button>
-	Customize
-	<Button.Icon type="gear" /> 
+  Customize
+  <Button.Icon type="gear" /> 
 </Button>
 ```
 
