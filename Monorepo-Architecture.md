@@ -23,7 +23,6 @@
 ├── packages
 ├── storybook-static
 ├── README.md
-├── clean-package.config.json
 ├── jest.config.ts
 ├── lerna.json
 ├── package.json
@@ -51,7 +50,6 @@
 |     ├── theme
 |     ├── tooltip
 |     └── utils
-├── rollup.config.js
 ├── setup-jest.ts
 ├── tsconfig.json
 ├── tsupconfig.ts
