@@ -24,7 +24,6 @@
 ├── storybook-static
 ├── README.md
 ├── jest.config.ts
-├── lerna.json
 ├── package.json
 |     ├── box
 |     ├── button
