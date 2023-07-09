@@ -43,7 +43,7 @@ JDesignSystem은 복잡한 사용자 인터페이스를 위한 높은 수준의 
 
 으로 나눌 수 있었습니다. 
 
-### 왜 Compound Component 패턴인가요?
+### 왜 Compound Component 패턴을 선택했나요?
 
 팀 내 평가 결과, Dot Notation을 사용한 Compound Component 형태의 4번 인터페이스가 가장 컴포넌트 지향적이며, 코드의 구조를 직관적으로 이해하기 쉽다는 결론에 도달 했습니다.
 
