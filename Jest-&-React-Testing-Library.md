@@ -2,10 +2,10 @@ JDesignSystem에서는 Jest와 React Testing Library를 사용하여 기능 중�
 
 ## 왜 Jest와 React Testing Library 인가요?
 
-1. **Jest**.   
+1. **Jest**  
 Jest는 매우 빠르고 안정적인 테스트 환경을 제공합니다. Jest는 스냅샷 테스팅, 비동기 테스팅 등 다양한 테스팅 기능을 지원하며, 간편한 설정과 함께 확장성 또한 높습니다.
     
-2. **React Testing Library**.  
+2. **React Testing Library**  
 React Testing Library는 사용자 경험 중심의 테스트를 도와주는 라이브러리입니다. 이 라이브러리를 사용하면, 컴포넌트의 상태가 아닌 사용자의 관점에서의 동작을 테스트할 수 있어, 실제 사용 시나리오에 더 가까운 테스트를 작성할 수 있습니다.  
 
 `Jest`와 `React Testing Library`를 함께 사용함으로써 프로젝트의 테스트를 효과적으로 수행할 수 있습니다.  
